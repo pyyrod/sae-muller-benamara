@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progression dans le BUT MMI</title>
+  <meta name="description" content="Le parcours des 271 étudiants entrés en BUT MMI à l'IUT Nancy-Charlemagne entre 2021 et 2025, de la rentrée au diplôme.">
+  <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=31">
+</head>
+<body>
+
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="barre" id="barre">
+  <a class="marque" href="#haut">Progression en MMI</a>
+  <nav aria-label="Étapes du parcours">
+    <ol class="etapes-nav">
+      <li><a href="#entree">Entrée</a></li>
+      <li><a href="#filtre">1re année</a></li>
+      <li><a href="#diplome">Diplôme</a></li>
+      <li><a href="#national">National</a></li>
+      <li><a href="#video">Vidéo</a></li>
+    </ol>
+  </nav>
+  <div class="barre-droite">
+    <nav class="versions" aria-label="Version du site">
+      <a href="../../Site1/site/index.html">Site 1</a>
+      <a href="index.html" aria-current="page">Site 2 (IA)</a>
+    </nav>
+    <a class="bouton bouton-barre" href="#chiffres">Trouver un chiffre</a>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="haut" aria-labelledby="titre-site">
+    <div class="hero-texte">
+      <h1 id="titre-site">Du BUT1 au diplôme, <em>271 étudiants</em> en MMI</h1>
+      <p>Entre 2021 et 2025, 271 étudiants sont entrés en BUT1 MMI à l'IUT Nancy-Charlemagne. On a suivi leur parcours jusqu'au diplôme.</p>
+      <div class="actions">
+        <a class="bouton bouton-fonce" href="#entree">Commencer la lecture</a>
+        <a class="bouton bouton-blanc" href="#chiffres">Trouver un chiffre</a>
+      </div>
+    </div>
+
+    <figure class="disque" id="disque-hero">
+      <div class="disque-svg" data-svg="../svg/planche_disque.svg" role="img"
+           aria-label="Un sol vu en perspective avec cinq anneaux de traits bleus autour d'un étudiant debout. Chaque anneau est une rentrée, de 2021 au centre à 2025 au bord, et chaque petit amas de traits est un étudiant inscrit."></div>
+      <p class="bulle-disque" id="bulle-disque" aria-hidden="true"></p>
+      <figcaption>
+        <span class="legende-titre">Un anneau par rentrée, un amas de traits par étudiant</span>
+        <span class="rentrees" role="group" aria-label="Voir une rentrée sur le disque">
+          <button type="button" data-anneau="0" aria-label="Rentrée 2021 : 57 inscrits, 31 AB et 26 BT">2021 <b>57</b></button>
+          <button type="button" data-anneau="1" aria-label="Rentrée 2022 : 52 inscrits, 28 AB et 24 BT">2022 <b>52</b></button>
+          <button type="button" data-anneau="2" aria-label="Rentrée 2023 : 52 inscrits, 25 AB et 27 BT">2023 <b>52</b></button>
+          <button type="button" data-anneau="3" aria-label="Rentrée 2024 : 53 inscrits, 26 AB et 27 BT">2024 <b>53</b></button>
+          <button type="button" data-anneau="4" aria-label="Rentrée 2025 : 57 inscrits, 30 AB et 27 BT">2025 <b>57</b></button>
+        </span>
+      </figcaption>
+    </figure>
+
+    <ul class="sources-rangee" aria-label="Sources">
+      <li>PV APOGEE, IUT Nancy-Charlemagne</li>
+      <li>MESRE-SIES, Note Flash n°30</li>
+      <li>Université de Lorraine</li>
+    </ul>
+  </section>
+
+  <!-- ============ TROUVER UN CHIFFRE ============ -->
+  <section class="chiffres" id="chiffres" aria-labelledby="titre-chiffres">
+    <h2 id="titre-chiffres" class="titre-centre">Trouver un <em>chiffre</em></h2>
+    <p class="chapo">Cliquez sur une question : la réponse exacte s'affiche au centre, avec la page du PDF d'où elle vient.</p>
+    <dl class="lexique" aria-label="Les mots à connaître pour lire les chiffres">
+      <div><dt>AB</dt><dd>bac général</dd></div>
+      <div><dt>BT</dt><dd>bac technologique</dd></div>
+      <div><dt>Jury</dt><dd>la réunion de fin d'année qui décide qui passe</dd></div>
+      <div><dt>Ajourné</dt><dd>pas autorisé à passer à l'année suivante</dd></div>
+    </dl>
+
+    <div class="hub" id="hub">
+      <ul class="questions questions-gauche" id="questions-gauche"></ul>
+      <div class="panneau" id="panneau">
+        <div class="panneau-tete">
+          <span class="panneau-pastille" aria-hidden="true">MMI</span>
+          <span>Réponse</span>
+        </div>
+        <p class="panneau-question" id="panneau-question"></p>
+        <div class="panneau-corps" aria-live="polite">
+          <p class="panneau-valeur" id="panneau-valeur"></p>
+          <p class="panneau-texte" id="panneau-texte"></p>
+        </div>
+        <div class="panneau-pied">
+          <span id="panneau-source"></span>
+          <a id="panneau-lien" href="#entree">Voir dans le récit</a>
+        </div>
+      </div>
+      <ul class="questions questions-droite" id="questions-droite"></ul>
+      <div class="liens" id="liens" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ ENTRÉE ET 1RE ANNÉE : LE DISQUE SE RANGE ============ -->
+  <section class="recit" id="entree" aria-labelledby="titre-entree">
+    <div class="scene">
+      <div class="scene-cadre">
+        <div class="disque-svg" id="disque-scene" data-svg="../svg/planche_disque.svg" role="img"
+             aria-label="Les 271 étudiants, d'abord en amas de traits sur les anneaux, puis en silhouettes rangées par groupe et par rentrée. Le texte à côté décrit chaque étape."></div>
+        <div class="etiquettes" id="etiquettes-scene" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="etapes">
+      <article class="etape" data-etape="anneaux">
+        <h2 id="titre-entree">L'entrée <em>en BUT1</em></h2>
+        <p>Chaque anneau est une rentrée, de 2021 au centre à 2025 au bord. Chaque petit amas de traits est un étudiant : 57, 52, 52, 53 et 57 inscrits, soit 271 en tout.</p>
+      </article>
+      <article class="etape" data-etape="groupes">
+        <h3>140 bacs généraux, <em>131 bacs techno</em></h3>
+        <p>Le groupe AB réunit les bacheliers généraux, le groupe BT les bacheliers technologiques. Chaque silhouette est un étudiant : à gauche les AB, à droite les BT, une ligne par rentrée. Chaque année, la promo est coupée presque en deux.</p>
+      </article>
+      <article class="etape" data-etape="jury" id="filtre">
+        <h3>Fin de BUT1 : <em>225 passent</em> en BUT2</h3>
+        <p>En fin d'année, le jury décide qui passe en BUT2. Sur les 271 inscrits, 225 passent et 14 sont ajournés, c'est-à-dire pas autorisés à continuer (en noir). Les 32 qui descendent sur la dernière ligne sont partis avant le jury : démission, réorientation ou abandon. À leur place, il reste une chaise vide.</p>
+        <p>En 2021, personne n'est parti avant le jury, mais 13 étudiants ont été ajournés.</p>
+      </article>
+      <article class="etape" data-etape="bt">
+        <h3>23 des 32 départs <em>sont des BT</em></h3>
+        <p>Chez les BT, 23 étudiants sur 131 sont partis avant le jury, soit 17,6 %. Chez les AB, c'est 9 sur 140, soit 6,4 % (en pâle). C'est ce qui explique le taux de passage des BT, juste en dessous.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PARTIE 1 : LE TAUX DE PASSAGE, INSCRITS OU PRÉSENTS ============ -->
+  <section class="bloc" aria-labelledby="titre-passage">
+    <div class="bloc-texte">
+      <h2 id="titre-passage">De 2022 à 2025, les BT passent à 100 % <em>sans compter les 23 partis</em></h2>
+      <p>On peut calculer le taux de passage en BUT2 de deux façons. Sur les inscrits, on garde tous ceux qui ont commencé l'année. Sur les présents, on retire ceux qui sont partis avant le jury. Le PDF de l'IUT donne les deux versions.</p>
+    </div>
+
+    <div class="commandes">
+      <div class="bascule" role="group" aria-label="Mode de calcul du taux">
+        <button type="button" data-mode="surInscrits" aria-pressed="true">Sur les inscrits</button>
+        <button type="button" data-mode="surPresents" aria-pressed="false">Sur les présents</button>
+      </div>
+    </div>
+
+    <figure class="graphique-cadre">
+      <span class="mot-geant" id="mot-geant" aria-hidden="true">100 %</span>
+      <div class="graphique" id="g-passage"></div>
+      <figcaption class="lecture" id="lecture-passage" aria-live="polite"></figcaption>
+    </figure>
+    <button type="button" class="voir-tableau" aria-expanded="false" aria-controls="t-passage">Voir le tableau</button>
+    <div class="tableau" id="t-passage" hidden></div>
+    <p class="source">Source : PDF MMI, page 1 (PV APOGEE). Version 1 sur les inscrits, version 2 sur les présents.</p>
+  </section>
+
+  <!-- ============ PARTIE 2 : LES PHOTOS DE CLASSE ============ -->
+  <section class="recit recit-promo" id="diplome" aria-labelledby="titre-diplome">
+    <div class="bloc-texte">
+      <h2 id="titre-diplome">Trois promos suivies <em>jusqu'au diplôme</em></h2>
+      <p>On a dessiné chaque promo comme une photo de classe. Une silhouette pleine est un bac général (AB), une silhouette en contour un bac techno (BT). Quand quelqu'un quitte le parcours, il ne reste que sa chaise.</p>
+    </div>
+
+    <div class="scene scene-photo">
+      <div class="commandes commandes-scene">
+        <div class="bascule" role="group" aria-label="Choisir la promo" id="choix-promo">
+          <button type="button" data-promo="0" aria-pressed="true">2021-2023</button>
+          <button type="button" data-promo="1" aria-pressed="false">2022-2024</button>
+          <button type="button" data-promo="2" aria-pressed="false">2023-2025</button>
+        </div>
+        <div class="bascule" role="group" aria-label="Choisir le groupe" id="choix-groupe-photo">
+          <button type="button" data-groupe="ensemble" aria-pressed="true">Tous</button>
+          <button type="button" data-groupe="ab" aria-pressed="false">AB</button>
+          <button type="button" data-groupe="bt" aria-pressed="false">BT</button>
+        </div>
+      </div>
+
+      <div class="scene-cadre photo-cadre" id="photo-cadre" role="img" aria-label="">
+        <span class="mot-geant mot-promo" id="mot-promo" aria-hidden="true">2021</span>
+        <div class="photo" id="photo-0" data-svg="../svg/planche_promo-2021.svg"></div>
+        <div class="photo" id="photo-1" data-svg="../svg/planche_promo-2022.svg" hidden></div>
+        <div class="photo" id="photo-2" data-svg="../svg/planche_promo-2023.svg" hidden></div>
+        <p class="compteur"><b id="compteur-nombre">57</b> <span id="compteur-texte">inscrits en BUT1</span></p>
+      </div>
+    </div>
+
+    <div class="etapes" id="etapes-promo">
+      <!-- rempli par le script : une étape par palier, avec les chiffres de la promo choisie -->
+    </div>
+  </section>
+
+  <!-- ============ PARTIE 1 : LES 3 TRAJECTOIRES ============ -->
+  <section class="bloc" aria-labelledby="titre-trajectoire">
+    <div class="bloc-texte">
+      <h2 id="titre-trajectoire">La plus grosse perte, <em>c'est après le BUT1</em></h2>
+      <p>Les trois promos sur les mêmes six paliers, en pourcentage des inscrits. Cliquez sur un point pour voir combien d'étudiants sont partis à cette étape.</p>
+      <p>Ici, un étudiant « sorti après le BUT1 » est quelqu'un qui n'est plus là à la rentrée de BUT2, ajournés compris. C'est pour ça que ces chiffres sont plus hauts que les départs pendant l'année vus plus haut.</p>
+    </div>
+
+    <div class="commandes">
+      <div class="bascule" role="group" aria-label="Choisir le groupe" id="choix-groupe-traj">
+        <button type="button" data-groupe="ensemble" aria-pressed="true">Ensemble</button>
+        <button type="button" data-groupe="ab" aria-pressed="false">Groupe AB</button>
+        <button type="button" data-groupe="bt" aria-pressed="false">Groupe BT</button>
+      </div>
+    </div>
+
+    <div class="graphique-et-fiche">
+      <figure class="graphique-cadre">
+        <div class="graphique" id="g-trajectoire"></div>
+      </figure>
+      <aside class="fiche" id="fiche-trajectoire" aria-live="polite">
+        <p class="fiche-vide">Cliquez sur un point du graphique.</p>
+      </aside>
+    </div>
+    <button type="button" class="voir-tableau" aria-expanded="false" aria-controls="t-trajectoire">Voir le tableau</button>
+    <div class="tableau" id="t-trajectoire" hidden></div>
+    <p class="source">Source : PDF MMI, pages 2, 3 et 4 (PV APOGEE).</p>
+  </section>
+
+  <!-- ============ PARTIE 1 : COMPARAISON NATIONALE ============ -->
+  <section class="bloc bloc-national" id="national" aria-labelledby="titre-national">
+    <div class="bloc-texte">
+      <h2 id="titre-national">En dessous du national en 1re année, <em>au-dessus</em> au diplôme</h2>
+      <p>Ici on compare les néo-bacheliers 2021 : 45 étudiants en MMI à Nancy, 1 725 dans toute la France. Ce ne sont pas exactement les 57 de la promo 2021-2023, parce que le ministère ne garde que ceux qui ont eu le bac l'année de leur entrée.</p>
+    </div>
+
+    <div class="commandes">
+      <div class="bascule" role="group" aria-label="Spécialités affichées">
+        <button type="button" id="autres-specialites" aria-pressed="false">Afficher les autres spécialités de l'IUT</button>
+      </div>
+    </div>
+
+    <div class="graphique-et-fiche">
+      <figure class="graphique-cadre">
+        <div class="graphique" id="g-national"></div>
+      </figure>
+      <aside class="fiche fiche-cobalt" id="fiche-national" aria-live="polite"></aside>
+    </div>
+    <button type="button" class="voir-tableau" aria-expanded="false" aria-controls="t-national">Voir le tableau</button>
+    <div class="tableau" id="t-national" hidden></div>
+    <p class="source">Source : PDF Comparatif, page 1. National : MESRE-SIES, Note Flash n°30 (novembre 2026). IUT : PV APOGEE. Les écarts sont calculés par le ministère sur les taux exacts, avant arrondi : c'est pour ça que 73 % contre 79 % donne un écart de 5 points et pas de 6.</p>
+  </section>
+
+  <!-- ============ PARTIE 3 : MOTION DESIGN ============ -->
+  <section class="bloc bloc-video" id="video" aria-labelledby="titre-video">
+    <div class="bloc-texte">
+      <h2 id="titre-video">Les places vides, <em>en vidéo</em></h2>
+      <p>Pour la partie 3, on a fait une vidéo de 48 secondes avec les mêmes chiffres. Chaque rentrée est un amphithéâtre éclairé, et chaque étudiant parti avant le jury laisse une place vide.</p>
+    </div>
+    <!-- la vidéo reste dans motion/rendu, on ne la copie pas dans le site -->
+    <div class="lecteur" id="lecteur">
+      <video class="video-motion" preload="metadata" playsinline
+             poster="img/motion-affiche.jpg" aria-describedby="resume-video">
+        <source src="../motion/rendu/MOTION%20IA.mp4" type="video/mp4">
+        Ton navigateur ne lit pas cette vidéo. <a href="../motion/rendu/MOTION%20IA.mp4">La télécharger</a>.
+      </video>
+      <button type="button" class="l-grand" aria-label="Lancer la vidéo"><span class="i-play"></span></button>
+      <div class="l-barre">
+        <button type="button" class="l-btn l-lecture" aria-label="Lecture" title="Lecture (espace)"><span class="i-play"></span></button>
+        <span class="l-temps" aria-hidden="true">0:00 / 0:48</span>
+        <input type="range" class="l-progres" min="0" max="1000" value="0" step="1" aria-label="Position dans la vidéo" title="Avancer ou reculer">
+        <button type="button" class="l-btn l-son" aria-label="Couper le son" aria-pressed="false" title="Son (m)"><span class="i-son"></span></button>
+        <button type="button" class="l-btn l-plein" aria-label="Plein écran" title="Plein écran (f)"><span class="i-plein"></span></button>
+      </div>
+    </div>
+    <ul class="resume-video" id="resume-video">
+      <li><b>32 places vides</b> en BUT1 de 2022 à 2025, 8 par rentrée.</li>
+      <li><b>23 sur 32</b> sont des bacs techno.</li>
+      <li><b>1 ajourné</b> seulement depuis 2022.</li>
+      <li><b>Promo 2022 :</b> 44 en BUT2, 40 diplômés.</li>
+    </ul>
+  </section>
+
+  <!-- ============ À RETENIR ============ -->
+  <section class="bloc retenir" aria-labelledby="titre-retenir">
+    <h2 id="titre-retenir">À <em>retenir</em></h2>
+    <ol class="retenir-liste">
+      <li><span class="retenir-chiffre">34 sur 161</span><p>C'est en 1re année qu'on perd le plus d'étudiants. Dans les trois promos suivies, 34 étudiants ne sont plus là en BUT2. Après le BUT2, il n'en part plus que 8.</p></li>
+      <li><span class="retenir-chiffre">17,6 %</span><p>des BT partent pendant la 1re année, avant le jury, contre 6,4 % des AB. Depuis 2022, tous les BT restés jusqu'au jury passent en BUT2.</p></li>
+      <li><span class="retenir-chiffre">2,5 points</span><p>Au diplôme, l'écart entre AB et BT est faible : 72,6 % contre 70,1 %. Et MMI à Nancy fait un peu mieux que le national en 3 ans : 64 % contre 63 %.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ MÉTHODE ============ -->
+  <section class="bloc methode" aria-labelledby="titre-methode">
+    <h2 id="titre-methode">Méthode et <em>sources</em></h2>
+    <div class="methode-colonnes">
+      <dl>
+        <dt>BUT et MMI</dt>
+        <dd>Bachelor universitaire de technologie, en trois ans (BUT1, BUT2, BUT3). MMI : Métiers du multimédia et de l'internet.</dd>
+        <dt>Jury</dt>
+        <dd>La réunion de fin d'année qui décide qui passe à l'année suivante.</dd>
+        <dt>Ajourné</dt>
+        <dd>Étudiant que le jury n'autorise pas à passer à l'année suivante.</dd>
+        <dt>Inscrits</dt>
+        <dd>Tous les étudiants inscrits en BUT1 à la rentrée.</dd>
+        <dt>Présents</dt>
+        <dd>Les inscrits moins ceux qui sont partis avant le jury (démission, réorientation, abandon). L'IUT les appelle «&nbsp;Autres&nbsp;».</dd>
+        <dt>Autorisés à continuer</dt>
+        <dd>Admis ou AJAC : on passe à l'année suivante, même avec un module à repasser.</dd>
+        <dt>Groupes AB et BT</dt>
+        <dd>AB : bac général. BT : bac technologique.</dd>
+        <dt>Néo-bacheliers</dt>
+        <dd>Étudiants entrés en BUT1 l'année où ils ont eu le bac. C'est la population utilisée par le ministère.</dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <p>SAE 303, BUT MMI 2e année, IUT Nancy-Charlemagne, 2026-2027.</p>
+</footer>
+
+<div class="infobulle" id="infobulle" role="tooltip" hidden></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="js/donnees.js?v=25"></script>
+<script src="js/dessins.js?v=25"></script>
+<script src="js/graphiques.js?v=25"></script>
+<script src="js/page.js?v=30"></script>
+</body>
+</html>

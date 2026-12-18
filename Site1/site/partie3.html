@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partie 3 : le motion design</title>
+  <link rel="stylesheet" href="style.css?v=8">
+</head>
+<body class="partie">
+
+  <nav class="versions" aria-label="Version du site">
+    <a href="index.html" aria-current="page">Site 1</a>
+    <a href="../../Site2/site/index.html">Site 2 (IA)</a>
+  </nav>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="partie1.html">Partie 1</a>
+    <a href="partie2.html">Partie 2</a>
+    <a href="partie3.html" class="actif">Partie 3</a>
+  </nav>
+
+  <main>
+    <h1>Partie 3 : le motion design</h1>
+
+    <p>
+      Une vidéo d'1 min 12 avec les mêmes chiffres que les parties 1 et 2.
+      Les étudiants font la queue devant la porte du jury, puis montent dans un train par promo jusqu'au diplôme.
+    </p>
+
+    <!-- la vidéo reste dans motion/rendu, on ne la copie pas dans le site -->
+    <video class="video-motion" controls preload="metadata" playsinline
+           poster="img/motion-affiche.jpg"
+           aria-describedby="resume-video">
+      <source src="../motion/rendu/Partie%203.mp4" type="video/mp4">
+      Ton navigateur ne lit pas cette vidéo. <a href="../motion/rendu/Partie%203.mp4">La télécharger</a>.
+    </video>
+
+    <h2>Ce que montre la vidéo</h2>
+    <ul class="resume" id="resume-video">
+      <li>Rentrée 2024 : les 53 inscrits font la queue devant le jury de fin de BUT1, et ceux qui partent pendant l'année sortent de la file.</li>
+      <li>100 % de ceux qui restent jusqu'au jury passent en BUT2, mais ça ne fait que 84,9 % des inscrits.</li>
+      <li>Une porte par rentrée, de 2021 à 2025 : 77 %, 100 %, 100 %, 100 % et 98 % des présents passent.</li>
+      <li>Un train par promo : 34 étudiants descendent après la 1re année, 8 en 2e année, et 115 arrivent au diplôme, soit 71 %.</li>
+    </ul>
+  </main>
+</body>
+</html>

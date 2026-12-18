@@ -1,0 +1,244 @@
+{
+ "partants": [
+  {
+   "annee": "2022",
+   "place": 6,
+   "rang": 2,
+   "depart": 579,
+   "bt": false
+  },
+  {
+   "annee": "2022",
+   "place": 7,
+   "rang": 2,
+   "depart": 578,
+   "bt": false
+  },
+  {
+   "annee": "2022",
+   "place": 14,
+   "rang": 3,
+   "depart": 582,
+   "bt": true
+  },
+  {
+   "annee": "2022",
+   "place": 20,
+   "rang": 3,
+   "depart": 582,
+   "bt": true
+  },
+  {
+   "annee": "2022",
+   "place": 32,
+   "rang": 5,
+   "depart": 579,
+   "bt": true
+  },
+  {
+   "annee": "2022",
+   "place": 38,
+   "rang": 5,
+   "depart": 574,
+   "bt": true
+  },
+  {
+   "annee": "2022",
+   "place": 41,
+   "rang": 6,
+   "depart": 579,
+   "bt": true
+  },
+  {
+   "annee": "2022",
+   "place": 49,
+   "rang": 6,
+   "depart": 576,
+   "bt": true
+  },
+  {
+   "annee": "2023",
+   "place": 1,
+   "rang": 1,
+   "depart": 642,
+   "bt": false
+  },
+  {
+   "annee": "2023",
+   "place": 19,
+   "rang": 3,
+   "depart": 640,
+   "bt": true
+  },
+  {
+   "annee": "2023",
+   "place": 20,
+   "rang": 3,
+   "depart": 647,
+   "bt": false
+  },
+  {
+   "annee": "2023",
+   "place": 28,
+   "rang": 4,
+   "depart": 640,
+   "bt": true
+  },
+  {
+   "annee": "2023",
+   "place": 30,
+   "rang": 5,
+   "depart": 643,
+   "bt": true
+  },
+  {
+   "annee": "2023",
+   "place": 32,
+   "rang": 5,
+   "depart": 642,
+   "bt": false
+  },
+  {
+   "annee": "2023",
+   "place": 43,
+   "rang": 6,
+   "depart": 640,
+   "bt": true
+  },
+  {
+   "annee": "2023",
+   "place": 48,
+   "rang": 6,
+   "depart": 647,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 2,
+   "rang": 1,
+   "depart": 705,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 16,
+   "rang": 3,
+   "depart": 701,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 20,
+   "rang": 3,
+   "depart": 700,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 21,
+   "rang": 4,
+   "depart": 704,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 32,
+   "rang": 5,
+   "depart": 701,
+   "bt": false
+  },
+  {
+   "annee": "2024",
+   "place": 33,
+   "rang": 5,
+   "depart": 700,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 40,
+   "rang": 5,
+   "depart": 704,
+   "bt": true
+  },
+  {
+   "annee": "2024",
+   "place": 41,
+   "rang": 6,
+   "depart": 704,
+   "bt": true
+  },
+  {
+   "annee": "2025",
+   "place": 13,
+   "rang": 2,
+   "depart": 771,
+   "bt": true
+  },
+  {
+   "annee": "2025",
+   "place": 27,
+   "rang": 4,
+   "depart": 770,
+   "bt": false
+  },
+  {
+   "annee": "2025",
+   "place": 33,
+   "rang": 4,
+   "depart": 774,
+   "bt": true
+  },
+  {
+   "annee": "2025",
+   "place": 34,
+   "rang": 5,
+   "depart": 772,
+   "bt": true
+  },
+  {
+   "annee": "2025",
+   "place": 40,
+   "rang": 5,
+   "depart": 772,
+   "bt": false
+  },
+  {
+   "annee": "2025",
+   "place": 42,
+   "rang": 5,
+   "depart": 772,
+   "bt": true
+  },
+  {
+   "annee": "2025",
+   "place": 48,
+   "rang": 6,
+   "depart": 772,
+   "bt": false
+  },
+  {
+   "annee": "2025",
+   "place": 53,
+   "rang": 6,
+   "depart": 774,
+   "bt": true
+  }
+ ],
+ "plans": {},
+ "diplomes": 40,
+ "reperes": {
+  "F_32": 846,
+  "F_23": 947,
+  "F_BUT2": 1039,
+  "F_BUT3": 1092,
+  "F_DIPL": 1178,
+  "F_BLANC": 1215,
+  "huit": [
+   584,
+   649,
+   709,
+   780
+  ]
+ }
+}

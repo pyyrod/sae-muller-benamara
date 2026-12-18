@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partie 1 : la première année fait le tri</title>
+  <link rel="stylesheet" href="style.css?v=8">
+  <!-- Chart.js + le plugin qui écrit les chiffres dans les barres -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+</head>
+<body class="partie">
+
+  <nav class="versions" aria-label="Version du site">
+    <a href="index.html" aria-current="page">Site 1</a>
+    <a href="../../Site2/site/index.html">Site 2 (IA)</a>
+  </nav>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="partie1.html" class="actif">Partie 1</a>
+    <a href="partie2.html">Partie 2</a>
+    <a href="partie3.html">Partie 3</a>
+  </nav>
+
+  <main>
+    <h1>Partie 1 : la première année fait le tri</h1>
+
+    <!-- les onglets : un graphique à la fois, pas besoin de descendre dans la page -->
+    <div class="onglets" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="panneau-promos" onclick="ouvrir('panneau-promos', this)">Les 3 promos</button>
+      <button role="tab" aria-selected="false" aria-controls="panneau-passage" onclick="ouvrir('panneau-passage', this)">Le passage en BUT2</button>
+      <button role="tab" aria-selected="false" aria-controls="panneau-ecart" onclick="ouvrir('panneau-ecart', this)">Nancy et la France</button>
+    </div>
+
+    <!-- graphique 1 : ce que deviennent les promos -->
+    <section id="panneau-promos" class="panneau" role="tabpanel">
+      <h2 class="titre-graphique">Ce que sont devenus les inscrits de BUT1, promo par promo (en nombre d'étudiants)</h2>
+      <div class="graphique petit"><canvas id="promos" role="img"
+        aria-label="Promo 2021-2023 : 38 diplômés, 15 partis après le BUT1, 4 autres. Promo 2022-2024 : 40, 8 et 4. Promo 2023-2025 : 37, 11 et 4."></canvas></div>
+      <p class="source">Ce que sont devenus les inscrits de BUT1, en nombre d'étudiants. Source : IUT Nancy-Charlemagne (PV APOGEE).</p>
+    </section>
+
+    <!-- graphique 2 : le passage en BUT2 année par année -->
+    <section id="panneau-passage" class="panneau" role="tabpanel" hidden>
+      <div class="boutons">
+        <button class="actif" onclick="montrer('tous', this)">Tout le monde</button>
+        <button onclick="montrer('ab', this)">Bac général (AB)</button>
+        <button onclick="montrer('bt', this)">Bac techno (BT)</button>
+      </div>
+      <h2 class="titre-graphique">Ce que deviennent les étudiants à la fin du BUT1, de 2021 à 2025 (en nombre d'étudiants)</h2>
+      <div class="graphique"><canvas id="passage" role="img"
+        aria-label="Passage en BUT2 de 2021 à 2025 : 44, 44, 44, 45 et 48 passés. 13 ajournés en 2021 et 1 en 2025. 8 départs par an de 2022 à 2025 : 23 bacs technos et 9 bacs généraux en tout."></canvas></div>
+      <p class="source">
+        23 départs de bacs technos en 5 ans, contre 9 de bacs généraux. En 2021, personne n'a arrêté : les 13 ont été ajournés.
+        L'onglet « Les 3 promos » compte aussi les admis qui ne sont pas venus en BUT2 (2 en 2021, 3 en 2023).
+        Source : PV APOGEE.
+      </p>
+    </section>
+
+    <!-- graphique 3 : écart avec le national -->
+    <section id="panneau-ecart" class="panneau" role="tabpanel" hidden>
+      <h2 class="titre-graphique">Écart entre Nancy et la moyenne nationale en MMI, promo entrée en 2021 (en points)</h2>
+      <div class="graphique petit"><canvas id="ecart" role="img"
+        aria-label="Écart entre Nancy et la France : passage en 2e année moins 5 points, passage en 3e année plus 3, diplôme en 3 ans plus 2, diplôme en 3 ou 4 ans plus 2."></canvas></div>
+      <p class="source">
+        Écart en points avec le national, calculé par le ministère avant arrondi. Néo-bacheliers 2021 : 45 à Nancy, 1 725 en France.
+        Sources : MESRE-SIES (Note Flash n°30) et PV APOGEE.
+      </p>
+    </section>
+  </main>
+
+  <footer>BUT MMI 2A, IUT Nancy-Charlemagne, 2026-2027</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
